@@ -1,0 +1,334 @@
+.title-page-container {
+    user-select: text;
+    display: flex;
+    flex-direction: column;
+
+    margin: 12px;
+    gap: 0.5rem;
+
+}
+
+.title-page-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.2rem;
+    color: azure;
+}
+
+.favorite-button {
+    position: relative;
+    /* needed for ::after positioning */
+    color: gold;
+    font-size: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+    padding: 5px;
+    cursor: pointer;
+    /* pointer should now work */
+    user-select: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    width: 3rem;
+    height: 3rem;
+    box-sizing: border-box;
+    line-height: 1;
+}
+
+.favorite-button::after {
+
+    position: absolute;
+    top: 50%;
+    left: 110%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    white-space: nowrap;
+    font-size: 1rem;
+    opacity: 0;
+    pointer-events: none;
+    /* this ensures tooltip doesn't block clicks */
+    transition: opacity 0.2s;
+}
+
+.favorite-button.active::after {
+    content: "Remove from favorites";
+}
+
+.favorite-button.inactive::after {
+    content: "Add to favorites";
+}
+
+.favorite-button:hover::after {
+    background-color: rgba(255, 255, 255, 0.1);
+    opacity: 1;
+}
+
+/* light transparent background */
+
+
+
+.main-info {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    width: 100%;
+    align-items: flex-start;
+    align-items: stretch;
+    justify-content: space-between;
+}
+
+.rated-box {
+    display: flex;
+    /* flexbox for centering */
+    justify-content: center;
+    /* center horizontally */
+    align-items: center;
+    /* center vertically */
+    height: 76px;
+    width: 76px;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    font-weight: bold;
+    color: #ffffff;
+
+    font-size: 1.2rem;
+}
+
+.title-page {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    color: #222;
+    background: #fafafa;
+
+}
+
+.poster-section {
+    flex: 0 0 300px;
+    /* lock at 300px */
+}
+
+/* Poster image */
+.poster-section img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.info-grid {
+    flex: 1;
+    align-self: stretch;
+    /* makes it fill parent height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 10px 0;
+    padding: 0.5rem;
+}
+
+.info-grid p {
+
+    color: white;
+    margin: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #888;
+    /* horizontal line */
+}
+
+.info-grid p:last-child {
+
+    border-bottom: none;
+    /* remove line from last row */
+}
+
+.ratings-section {
+    flex: 0 1 auto;
+    min-width: 200px;
+    max-width: 450px;
+    /* optional limit */
+    display: flex;
+    flex-direction: column;
+    margin-top: 1rem;
+}
+
+.ratings-col {
+    display: flex;
+    flex-direction: column;
+    /* stack vertically */
+    gap: 1rem;
+    /* spacing between rows */
+    margin-top: 10px;
+    width: 100%;
+    /* ensure full width */
+}
+
+.rating-block {
+    display: flex;
+    flex-direction: row;
+    /* source on top, value below */
+    align-items: center;
+    /* center horizontally */
+    justify-content: space-between;
+
+    border-bottom: 1px solid #888;
+
+    padding: 10px;
+
+
+    min-height: 80px;
+    font-size: 1.1rem;
+    text-align: center;
+    width: 100%;
+    /* block stretches full row */
+    max-width: 400px;
+    /* optional: limit width so it doesn’t look too wide */
+    margin: 0 auto;
+    /* centers the block inside parent */
+}
+
+.rating-source {
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #ffffff;
+}
+
+.rating-value {
+    margin: 8px;
+    float: right;
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+.vertical-line {
+    border-left: 1px solid #888;
+    margin: 20px 0px;
+    align-self: stretch;
+    /* this makes it full height in a flex row */
+}
+
+.horizontal-line {
+    border-top: 1px solid #888;
+    margin: 10px 40px;
+
+
+    height: 0;
+}
+
+.details-section {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.details-section h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.details-section h1 span {
+    font-weight: normal;
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.meta {
+    margin-left: 1rem;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffffff;
+
+}
+
+.title-plot {
+    margin: 0px 1rem;
+    display: flex;
+    align-items: end;
+    gap: 1rem;
+    font-size: 2rem;
+
+    color: #ffffff;
+}
+
+.title-plot h3 {
+    font-size: 1rem;
+    font-weight: normal;
+    color: #ccc;
+}
+
+.plot {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 1rem 0;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #ffffff;
+    transition: all 0.4s ease;
+    overflow: hidden;
+    cursor: default;
+}
+
+/* Hidden state */
+.plot.hidden {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    cursor: pointer;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.05);
+    transition: all 0.4s ease-in-out;
+}
+
+.plot.hidden:hover {
+    background-color: rgb(129, 129, 129);
+}
+
+/* "Show" text on hover */
+.plot.hidden:hover .hidden-text::after {
+    color: #ffffff;
+    font-size: 1.8rem;
+    content: "Show";
+}
+
+.hidden-text::after {
+    color: #ffffff;
+    font-size: 1.8rem;
+    content: "Hidden";
+    transition: opacity 0.3s ease;
+}
+
+/* Visible state */
+.plot.visible {
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.1);
+    max-height: 500px;
+    opacity: 1;
+    transition: all 0.4s ease;
+}
+
+/* Animation when collapsing back */
+.plot.hidden {
+    max-height: 60px;
+    opacity: 0.7;
+}
+
+.ratings h3 {
+    margin-bottom: 0.5rem;
+}
+
+.ratings ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ratings li {
+    margin-bottom: 0.3rem;
+}

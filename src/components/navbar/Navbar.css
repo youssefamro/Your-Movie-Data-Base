@@ -1,0 +1,101 @@
+.navbar {
+    display: flex;
+    left: 0%;
+    top: 0%;
+    padding: 0px 2 rem;
+    width: 100%;
+    height: var(--navbar-height);
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--secbg-color);
+    color: white;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.nav-bar-logo {
+    font-size: 22px;
+    font-weight: bold;
+    font-family: Arial;
+    background: var(--secbg-color);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+}
+
+
+
+.nav-bar-logo-container {
+    user-select: none;
+    display: flex;
+    align-items: center;
+    padding: 8px 0.5rem;
+    border-radius: 12px;
+    background: linear-gradient(45deg, #8b8b8b, #bdbdbd, #6e6e6e, #c4c4c4);
+    background-size: 200% 200%;
+    transition: background-position 0.5s ease-in-out;
+}
+
+.nav-bar-logo-container:hover {
+    background-position: 100% 0;
+    cursor: pointer;
+}
+
+.nav-bar-search-container {
+    width: 100%;
+    margin: 0 2rem;
+
+    justify-self: center;
+}
+
+.nav-bar-favorites-container {
+    user-select: none;
+    position: relative;
+    background-color: transparent;
+    display: flex;
+    height: 32px;
+    border-radius: 16px;
+    padding: 0.5rem 16px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.nav-bar-favorites-container h2 {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+
+}
+
+.nav-bar-favorites-container:hover {
+    background-color: var(--gray-bg-color);
+    cursor: pointer;
+}
+
+.nav-bar-signup-container {
+
+    user-select: none;
+    position: relative;
+    background-color: transparent;
+    display: flex;
+    height: 32px;
+    border-radius: 16px;
+    padding: 0.5rem 16px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.nav-bar-signup-container h2 {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+
+}
+
+.nav-bar-signup-container:hover {
+    background-color: var(--gray-bg-color);
+    cursor: pointer;
+}

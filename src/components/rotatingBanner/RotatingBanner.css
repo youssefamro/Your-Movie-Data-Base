@@ -1,0 +1,76 @@
+.rotating-banner {
+    width: 100%;
+
+
+    padding: 1rem;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+
+
+.loop-container {
+    width: 100%;
+    overflow: hidden;
+
+
+}
+
+/* main loop */
+.loop-track {
+
+    display: flex;
+    width: fit-content;
+    animation: scrollLoop 30s linear infinite;
+}
+
+
+/* 🟡 stop animation on hover */
+.loop-container:hover .loop-track {
+    animation-play-state: paused;
+}
+
+/* boxes */
+.single-item-loop {
+
+    height: 200px;
+    padding: 5px;
+
+
+
+}
+
+/* light blur background */
+.single-item-loop:hover {
+    background-color: rgb(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+
+.banner-image {
+    color: azure;
+    width: auto;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.no-series-message {
+
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100px;
+    width: 100%;
+    padding: 0 10px;
+}
+
+@keyframes scrollLoop {
+    from {
+        transform: translateX(-50%);
+    }
+
+    to {
+        transform: translateX(0%);
+    }
+}

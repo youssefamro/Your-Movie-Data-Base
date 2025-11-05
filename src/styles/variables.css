@@ -1,0 +1,16 @@
+:root {
+
+    --firbg-color: #0e0e0eee;
+    --secbg-color: #141414ee;
+    --gray-bg-color: #7e7e7eee;
+    --logo-text-color: #1cddff;
+    --dark-text: #000000;
+    --color-primary: #1e90ff;
+    --color-secondary: #ff6347;
+    --color-accent: #32cd32;
+    --color-border: #d3d3d3;
+    --font-family: 'Arial, sans-serif';
+    --font-size-base: 16px;
+    --spacing-base: 8px;
+    --navbar-height: 56px;
+}
